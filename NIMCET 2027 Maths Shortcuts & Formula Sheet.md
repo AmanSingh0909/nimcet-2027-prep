@@ -19,19 +19,19 @@ These are the cheapest marks in the paper: every question follows one of a few c
 
 **Counting with sets** (|A| = m, |B| = n)
 
-```latex
+```math
 \text{Subsets} = 2^n,\quad \text{Proper subsets} = 2^n - 1,\quad |A \times B| = mn
 ```
 
-```latex
+```math
 \text{Relations from A to B} = 2^{mn},\quad \text{Functions A to B} = n^m,\quad \text{One-one} = {}^{n}P_{m}
 ```
 
-```latex
+```math
 n(A \cup B) = n(A) + n(B) - n(A \cap B)
 ```
 
-```latex
+```math
 n(A \cup B \cup C) = \sum n(A) - \sum n(A \cap B) + n(A \cap B \cap C)
 ```
 
@@ -59,15 +59,15 @@ Most questions here reduce to four tools: complement, conditional probability, B
 
 **Probability core**
 
-```latex
+```math
 P(A \cup B) = P(A) + P(B) - P(A \cap B)
 ```
 
-```latex
+```math
 P(A \mid B) = \frac{P(A \cap B)}{P(B)},\qquad \text{independent: } P(A \cap B) = P(A)\,P(B)
 ```
 
-```latex
+```math
 P(E_i \mid A) = \frac{P(E_i)\,P(A \mid E_i)}{\sum_j P(E_j)\,P(A \mid E_j)}
 ```
 
@@ -79,21 +79,21 @@ P(E_i \mid A) = \frac{P(E_i)\,P(A \mid E_i)}{\sum_j P(E_j)\,P(A \mid E_j)}
 
 Ways to get each sum with two dice (memorise this row):
 
-| Sum | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ways (out of 36) | 1 | 2 | 3 | 4 | 5 | 6 | 5 | 4 | 3 | 2 | 1 |
+| Sum              | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  | 11  | 12  |
+| ---------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ways (out of 36) | 1   | 2   | 3   | 4   | 5   | 6   | 5   | 4   | 3   | 2   | 1   |
 
 **Statistics core**
 
-```latex
+```math
 \text{Variance } \sigma^2 = \frac{\sum x^2}{n} - \bar{x}^{\,2},\qquad \text{SD} = \sqrt{\sigma^2}
 ```
 
-```latex
+```math
 \text{Mode} = 3\,\text{Median} - 2\,\text{Mean}
 ```
 
-```latex
+```math
 \text{Mean deviation about } a = \frac{\sum |x - a|}{n}
 ```
 
@@ -113,11 +113,11 @@ Algebra is the largest block of the paper. Quadratics, progressions and P&C each
 
 **Quadratic equations** (roots α, β of ax² + bx + c = 0)
 
-```latex
+```math
 \alpha + \beta = -\frac{b}{a},\qquad \alpha\beta = \frac{c}{a},\qquad |\alpha - \beta| = \frac{\sqrt{b^2 - 4ac}}{|a|}
 ```
 
-```latex
+```math
 \alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta,\qquad \alpha^3 + \beta^3 = (\alpha + \beta)^3 - 3\alpha\beta(\alpha + \beta)
 ```
 
@@ -130,22 +130,22 @@ Algebra is the largest block of the paper. Quadratics, progressions and P&C each
 
 **Indices and logarithms**
 
-```latex
+```math
 \log_a(mn) = \log_a m + \log_a n,\qquad \log_a b = \frac{\log_c b}{\log_c a},\qquad \log_a b \cdot \log_b a = 1
 ```
 
-- a^(log\_a x) = x, and log\_(a^k) b = (1/k) log\_a b.
-- a^(log\_c b) = b^(log\_c a): swapping base and exponent keeps the value.
+- a^(log_a x) = x, and log\_(a^k) b = (1/k) log_a b.
+- a^(log_c b) = b^(log_c a): swapping base and exponent keeps the value.
 - Always check the domain: the argument of a log must be positive and the base positive and not 1.
 - For an inequality, flip the sign when the base is between 0 and 1.
 
 **Progressions and series**
 
-```latex
+```math
 \text{AP: } a_n = a + (n-1)d,\quad S_n = \frac{n}{2}\,[2a + (n-1)d]
 ```
 
-```latex
+```math
 \text{GP: } a_n = ar^{n-1},\quad S_n = \frac{a(r^n - 1)}{r - 1},\quad S_\infty = \frac{a}{1 - r}\ (|r| < 1)
 ```
 
@@ -157,7 +157,7 @@ Algebra is the largest block of the paper. Quadratics, progressions and P&C each
 
 **Permutations and combinations**
 
-```latex
+```math
 {}^{n}P_{r} = \frac{n!}{(n-r)!},\qquad {}^{n}C_{r} = \frac{n!}{r!\,(n-r)!},\qquad {}^{n}C_{r} + {}^{n}C_{r-1} = {}^{n+1}C_{r}
 ```
 
@@ -174,7 +174,7 @@ Algebra is the largest block of the paper. Quadratics, progressions and P&C each
 
 **Binomial theorem**
 
-```latex
+```math
 (x + y)^n = \sum_{r=0}^{n} {}^{n}C_{r}\, x^{n-r} y^{r},\qquad T_{r+1} = {}^{n}C_{r}\, x^{n-r} y^{r}
 ```
 
@@ -186,12 +186,12 @@ Algebra is the largest block of the paper. Quadratics, progressions and P&C each
 
 **Matrices and determinants**
 
-```latex
+```math
 |AB| = |A||B|,\qquad |kA| = k^n |A|,\qquad A\,(\operatorname{adj}A) = |A|\,I,\qquad |\operatorname{adj}A| = |A|^{n-1}
 ```
 
 - A^(-1) = adj(A) / |A|, which exists only when |A| ≠ 0. Also (AB)^(-1) = B^(-1) A^(-1) and (AB)^T = B^T A^T.
-- Row operation R\_i → R\_i + k R\_j leaves the determinant unchanged. Swapping two rows flips its sign. Two identical or proportional rows give 0.
+- Row operation R_i → R_i + k R_j leaves the determinant unchanged. Swapping two rows flips its sign. Two identical or proportional rows give 0.
 - Take a common factor out of a row before expanding. Expand along the row or column with the most zeros.
 - A skew-symmetric matrix of odd order has determinant 0.
 - Special types: idempotent A² = A, involutory A² = I, nilpotent A^k = 0 for some k.
@@ -205,15 +205,15 @@ Learn the conic table below by heart. Most tangent and normal questions are a di
 
 **Points and lines**
 
-```latex
+```math
 \text{Section formula (internal): } \left(\frac{m x_2 + n x_1}{m+n},\ \frac{m y_2 + n y_1}{m+n}\right)
 ```
 
-```latex
+```math
 \text{Distance of } (x_1, y_1) \text{ from } ax + by + c = 0:\quad \frac{|a x_1 + b y_1 + c|}{\sqrt{a^2 + b^2}}
 ```
 
-```latex
+```math
 \tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|
 ```
 
@@ -232,7 +232,7 @@ Learn the conic table below by heart. Most tangent and normal questions are a di
 
 **Circle**
 
-```latex
+```math
 x^2 + y^2 + 2gx + 2fy + c = 0:\quad \text{centre } (-g, -f),\quad r = \sqrt{g^2 + f^2 - c}
 ```
 
@@ -244,17 +244,17 @@ x^2 + y^2 + 2gx + 2fy + c = 0:\quad \text{centre } (-g, -f),\quad r = \sqrt{g^2 
 
 **Conics at a glance** (standard forms, a > 0)
 
-| Property | Parabola y² = 4ax | Ellipse x²/a² + y²/b² = 1 (a > b) | Hyperbola x²/a² - y²/b² = 1 |
-| --- | --- | --- | --- |
-| Eccentricity e | 1 | √(1 - b²/a²) | √(1 + b²/a²) |
-| Focus / foci | (a, 0) | (±ae, 0) | (±ae, 0) |
-| Directrix | x = -a | x = ±a/e | x = ±a/e |
-| Latus rectum length | 4a | 2b²/a | 2b²/a |
-| Parametric point | (at², 2at) | (a cosθ, b sinθ) | (a secθ, b tanθ) |
-| Tangent at (x1, y1) | y y1 = 2a(x + x1) | x x1/a² + y y1/b² = 1 | x x1/a² - y y1/b² = 1 |
-| Tangent with slope m | y = mx + a/m | y = mx ± √(a²m² + b²) | y = mx ± √(a²m² - b²) |
-| Tangency condition for y = mx + c | c = a/m | c² = a²m² + b² | c² = a²m² - b² |
-| Normal at (x1, y1) | y - y1 = -(y1/2a)(x - x1); with slope m: y = mx - 2am - am³ | a²x/x1 - b²y/y1 = a² - b² | a²x/x1 + b²y/y1 = a² + b² |
+| Property                          | Parabola y² = 4ax                                           | Ellipse x²/a² + y²/b² = 1 (a > b) | Hyperbola x²/a² - y²/b² = 1 |
+| --------------------------------- | ----------------------------------------------------------- | --------------------------------- | --------------------------- |
+| Eccentricity e                    | 1                                                           | √(1 - b²/a²)                      | √(1 + b²/a²)                |
+| Focus / foci                      | (a, 0)                                                      | (±ae, 0)                          | (±ae, 0)                    |
+| Directrix                         | x = -a                                                      | x = ±a/e                          | x = ±a/e                    |
+| Latus rectum length               | 4a                                                          | 2b²/a                             | 2b²/a                       |
+| Parametric point                  | (at², 2at)                                                  | (a cosθ, b sinθ)                  | (a secθ, b tanθ)            |
+| Tangent at (x1, y1)               | y y1 = 2a(x + x1)                                           | x x1/a² + y y1/b² = 1             | x x1/a² - y y1/b² = 1       |
+| Tangent with slope m              | y = mx + a/m                                                | y = mx ± √(a²m² + b²)             | y = mx ± √(a²m² - b²)       |
+| Tangency condition for y = mx + c | c = a/m                                                     | c² = a²m² + b²                    | c² = a²m² - b²              |
+| Normal at (x1, y1)                | y - y1 = -(y1/2a)(x - x1); with slope m: y = mx - 2am - am³ | a²x/x1 - b²y/y1 = a² - b²         | a²x/x1 + b²y/y1 = a² + b²   |
 
 - Parabola: focal distance of (x1, y1) is x1 + a. Tangent at parameter t is ty = x + at². For a focal chord, t1 t2 = -1.
 - Ellipse: sum of focal distances is 2a. Hyperbola: difference of focal distances is 2a. Asymptotes of the hyperbola are y = ±(b/a)x.
@@ -267,11 +267,11 @@ Limits and integration are where most marks are won or lost. Memorise the standa
 
 **Standard limits** (x → 0 unless stated)
 
-```latex
+```math
 \frac{\sin x}{x} \to 1,\quad \frac{\tan x}{x} \to 1,\quad \frac{1 - \cos x}{x^2} \to \frac{1}{2},\quad \frac{e^x - 1}{x} \to 1,\quad \frac{\ln(1+x)}{x} \to 1
 ```
 
-```latex
+```math
 \frac{a^x - 1}{x} \to \ln a,\quad (1+x)^{1/x} \to e,\quad \left(1 + \frac{k}{x}\right)^x \to e^k\ (x \to \infty),\quad \frac{x^n - a^n}{x - a} \to n a^{n-1}\ (x \to a)
 ```
 
@@ -286,15 +286,15 @@ Limits and integration are where most marks are won or lost. Memorise the standa
 
 **Derivatives**
 
-| f(x) | f'(x) | f(x) | f'(x) |
-| --- | --- | --- | --- |
-| x^n | n x^(n-1) | sin⁻¹x | 1 / √(1 - x²) |
-| e^x | e^x | cos⁻¹x | -1 / √(1 - x²) |
-| a^x | a^x ln a | tan⁻¹x | 1 / (1 + x²) |
-| ln x | 1 / x | sec x | sec x tan x |
-| log\_a x | 1 / (x ln a) | cosec x | -cosec x cot x |
-| sin x | cos x | tan x | sec²x |
-| cos x | -sin x | cot x | -cosec²x |
+| f(x)    | f'(x)        | f(x)    | f'(x)          |
+| ------- | ------------ | ------- | -------------- |
+| x^n     | n x^(n-1)    | sin⁻¹x  | 1 / √(1 - x²)  |
+| e^x     | e^x          | cos⁻¹x  | -1 / √(1 - x²) |
+| a^x     | a^x ln a     | tan⁻¹x  | 1 / (1 + x²)   |
+| ln x    | 1 / x        | sec x   | sec x tan x    |
+| log_a x | 1 / (x ln a) | cosec x | -cosec x cot x |
+| sin x   | cos x        | tan x   | sec²x          |
+| cos x   | -sin x       | cot x   | -cosec²x       |
 
 - Product: (uv)' = u'v + uv'. Quotient: (u/v)' = (u'v - uv') / v². Chain: d/dx f(g(x)) = f'(g(x)) g'(x).
 - For y = f(x)^g(x), take ln of both sides first (logarithmic differentiation).
@@ -310,14 +310,14 @@ Limits and integration are where most marks are won or lost. Memorise the standa
 
 **Integration: standard forms**
 
-| Integrand | Result (+ C) | Integrand | Result (+ C) |
-| --- | --- | --- | --- |
-| x^n (n ≠ -1) | x^(n+1) / (n+1) | 1 / (a² + x²) | (1/a) tan⁻¹(x/a) |
-| 1 / x | ln of absolute x | 1 / √(a² - x²) | sin⁻¹(x/a) |
-| e^x | e^x | 1 / (x² - a²) | (1/2a) ln of absolute (x - a)/(x + a) |
-| a^x | a^x / ln a | 1 / (a² - x²) | (1/2a) ln of absolute (a + x)/(a - x) |
-| sec²x | tan x | 1 / √(x² ± a²) | ln of absolute (x + √(x² ± a²)) |
-| sec x tan x | sec x | √(a² - x²) | (x/2)√(a² - x²) + (a²/2) sin⁻¹(x/a) |
+| Integrand    | Result (+ C)     | Integrand      | Result (+ C)                          |
+| ------------ | ---------------- | -------------- | ------------------------------------- |
+| x^n (n ≠ -1) | x^(n+1) / (n+1)  | 1 / (a² + x²)  | (1/a) tan⁻¹(x/a)                      |
+| 1 / x        | ln of absolute x | 1 / √(a² - x²) | sin⁻¹(x/a)                            |
+| e^x          | e^x              | 1 / (x² - a²)  | (1/2a) ln of absolute (x - a)/(x + a) |
+| a^x          | a^x / ln a       | 1 / (a² - x²)  | (1/2a) ln of absolute (a + x)/(a - x) |
+| sec²x        | tan x            | 1 / √(x² ± a²) | ln of absolute (x + √(x² ± a²))       |
+| sec x tan x  | sec x            | √(a² - x²)     | (x/2)√(a² - x²) + (a²/2) sin⁻¹(x/a)   |
 
 - Also: ∫ sin x = -cos x, ∫ cos x = sin x, ∫ cosec²x = -cot x, ∫ tan x = ln of absolute sec x, ∫ cot x = ln of absolute sin x.
 - ∫ f'(x) / f(x) dx = ln of absolute f(x). Spot the numerator being the derivative of the denominator.
@@ -328,11 +328,11 @@ Limits and integration are where most marks are won or lost. Memorise the standa
 
 **Definite integrals: properties that save time**
 
-```latex
+```math
 \int_a^b f(x)\,dx = \int_a^b f(a + b - x)\,dx
 ```
 
-```latex
+```math
 \int_{-a}^{a} f(x)\,dx = \begin{cases} 2\int_0^a f(x)\,dx & f \text{ even} \\ 0 & f \text{ odd} \end{cases}
 ```
 
@@ -356,25 +356,25 @@ Four things carry this topic: multiple-angle identities, the principal-value ran
 
 **Standard angle values**
 
-| Angle | 0° | 30° | 45° | 60° | 90° |
-| --- | --- | --- | --- | --- | --- |
-| sin | 0 | 1/2 | 1/√2 | √3/2 | 1 |
-| cos | 1 | √3/2 | 1/√2 | 1/2 | 0 |
-| tan | 0 | 1/√3 | 1 | √3 | not defined |
+| Angle | 0°  | 30°  | 45°  | 60°  | 90°         |
+| ----- | --- | ---- | ---- | ---- | ----------- |
+| sin   | 0   | 1/2  | 1/√2 | √3/2 | 1           |
+| cos   | 1   | √3/2 | 1/√2 | 1/2  | 0           |
+| tan   | 0   | 1/√3 | 1    | √3   | not defined |
 
 Trick: sin of the five angles is √0/2, √1/2, √2/2, √3/2, √4/2. Cos is the same list reversed.
 
 **Identities**
 
-```latex
+```math
 \sin 2A = 2\sin A\cos A,\quad \cos 2A = \cos^2 A - \sin^2 A = 2\cos^2 A - 1 = 1 - 2\sin^2 A,\quad \tan 2A = \frac{2\tan A}{1 - \tan^2 A}
 ```
 
-```latex
+```math
 \sin 3A = 3\sin A - 4\sin^3 A,\qquad \cos 3A = 4\cos^3 A - 3\cos A
 ```
 
-```latex
+```math
 \sin C + \sin D = 2\sin\frac{C+D}{2}\cos\frac{C-D}{2},\qquad \cos C + \cos D = 2\cos\frac{C+D}{2}\cos\frac{C-D}{2}
 ```
 
@@ -388,13 +388,13 @@ Trick: sin of the five angles is √0/2, √1/2, √2/2, √3/2, √4/2. Cos is 
 
 **Inverse trigonometric functions**
 
-| Function | Principal value range |
-| --- | --- |
-| sin⁻¹ x | -π/2 to π/2 |
-| cos⁻¹ x | 0 to π |
-| tan⁻¹ x | -π/2 to π/2 (open) |
-| cot⁻¹ x | 0 to π (open) |
-| sec⁻¹ x | 0 to π, excluding π/2 |
+| Function  | Principal value range    |
+| --------- | ------------------------ |
+| sin⁻¹ x   | -π/2 to π/2              |
+| cos⁻¹ x   | 0 to π                   |
+| tan⁻¹ x   | -π/2 to π/2 (open)       |
+| cot⁻¹ x   | 0 to π (open)            |
+| sec⁻¹ x   | 0 to π, excluding π/2    |
 | cosec⁻¹ x | -π/2 to π/2, excluding 0 |
 
 - sin⁻¹ x + cos⁻¹ x = π/2 and tan⁻¹ x + cot⁻¹ x = π/2.
@@ -412,16 +412,16 @@ Trick: sin of the five angles is √0/2, √1/2, √2/2, √3/2, √4/2. Cos is 
 
 **Triangles** (sides a, b, c opposite angles A, B, C; s = semi-perimeter; R = circumradius; r = inradius)
 
-```latex
+```math
 \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R,\qquad \cos A = \frac{b^2 + c^2 - a^2}{2bc}
 ```
 
-```latex
+```math
 \Delta = \tfrac{1}{2}ab\sin C = \sqrt{s(s-a)(s-b)(s-c)},\qquad r = \frac{\Delta}{s},\qquad R = \frac{abc}{4\Delta}
 ```
 
 - tan(A/2) = r / (s - a). sin(A/2) = √\[(s - b)(s - c) / (bc)\]. Projection rule: a = b cos C + c cos B.
-- Median length: m\_a² = (2b² + 2c² - a²) / 4.
+- Median length: m_a² = (2b² + 2c² - a²) / 4.
 - Right triangle: R = hypotenuse / 2 and r = (sum of legs - hypotenuse) / 2.
 - Equilateral triangle of side a: area = (√3 / 4) a², R = a/√3, r = a / (2√3).
 - Given two sides and a non-included angle, there may be 0, 1 or 2 triangles. Check with the sine rule.
@@ -446,17 +446,17 @@ NIMCET maths is multiple choice, so the options are information. Use them before
 
 **Common traps**
 
-| Trap | What to do |
-| --- | --- |
-| Mixing up nPr and nCr | Ask whether swapping two chosen items gives a new outcome |
-| Forgetting the log domain | Check each root against "argument > 0" |
-| Squaring or dividing by a trig function | Test roots in the original equation |
-| sin⁻¹(sin x) = x assumed | Shift x into the principal range first |
-| "At least one" computed directly | Use 1 - P(none) |
-| Mean deviation about the wrong centre | Read whether it asks about mean or median |
-| Mixing up tangent and normal slopes | Normal slope = -1 / tangent slope |
-| Determinant of kA | Multiply by k^n, not k, for an n × n matrix |
-| Sign error in area between curves | Sketch first and subtract lower from upper |
+| Trap                                    | What to do                                                |
+| --------------------------------------- | --------------------------------------------------------- |
+| Mixing up nPr and nCr                   | Ask whether swapping two chosen items gives a new outcome |
+| Forgetting the log domain               | Check each root against "argument > 0"                    |
+| Squaring or dividing by a trig function | Test roots in the original equation                       |
+| sin⁻¹(sin x) = x assumed                | Shift x into the principal range first                    |
+| "At least one" computed directly        | Use 1 - P(none)                                           |
+| Mean deviation about the wrong centre   | Read whether it asks about mean or median                 |
+| Mixing up tangent and normal slopes     | Normal slope = -1 / tangent slope                         |
+| Determinant of kA                       | Multiply by k^n, not k, for an n × n matrix               |
+| Sign error in area between curves       | Sketch first and subtract lower from upper                |
 
 **Memorise cold, so you never calculate them mid-exam:** squares up to 30, cubes up to 15, factorials up to 8, the nCr values up to 10C5, the standard angle table, and the standard limits and integrals above.
 
